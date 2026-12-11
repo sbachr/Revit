@@ -1,0 +1,13 @@
+{
+  "name": "revit",
+  "version": "0.1.0",
+  "description": "Generator laporan revitalisasi sekolah: progres mingguan, termin, dokumen keuangan (BKU, BKT, BB, BPP) ke Excel dengan rumus hidup",
+  "private": true,
+  "scripts": {
+    "test": "node tests/cek-contoh.js"
+  },
+  "devDependencies": {
+    "exceljs": "^4.4.0"
+  },
+  "license": "MIT"
+}

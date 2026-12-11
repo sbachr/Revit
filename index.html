@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Revit — Generator Laporan Revitalisasi Sekolah</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Revit <small>Generator Laporan Revitalisasi Sekolah</small></h1>
+    <div class="bar">
+      <button id="btn-contoh" title="Isi semua form dengan data contoh palsu">Muat data contoh</button>
+      <button id="btn-ekspor" title="Simpan semua isian ke file .json">Simpan data (.json)</button>
+      <label class="btn">Buka data (.json)<input type="file" id="file-impor" accept=".json" hidden></label>
+      <button id="btn-kosong" class="danger" title="Hapus semua isian">Kosongkan</button>
+      <span id="saved" class="muted"></span>
+    </div>
+  </header>
+
+  <nav id="tabs"></nav>
+  <main id="panel"></main>
+
+  <footer class="muted">
+    Data tersimpan otomatis di browser ini saja (tidak dikirim ke mana pun).
+    Nota &amp; upah diisi dari transaksi asli; RAB hanya dipakai untuk jadwal dan <b>rencana</b> belanja.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/excel.js"></script>
+  <script src="js/sample.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
